@@ -16,9 +16,7 @@ Sonnet -> Terra
 
 Haiku -> Luna
 
-For models like DSV4.1 Flash and GLM 5.3 Flash
-
-ask your harness to make the lead and sub-researchers use the same model.
+For models like DSV4.1 Flash and GLM 5.3 Flash ask your harness to make the lead and sub-researchers use the same model.
 
 ## How it works
 
