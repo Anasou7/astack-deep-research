@@ -13,6 +13,7 @@ If you want the skill to work on Codex for example,
 ask Codex to clone the repo and swap models
 
 Sonnet -> Terra
+
 Haiku -> Luna
 
 For models like DSV4.1 Flash and GLM 5.3 Flash
