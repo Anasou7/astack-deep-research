@@ -2,7 +2,20 @@
 
 A [Claude Code](https://claude.com/claude-code) skill for deep, multi-source web research that ends in a cited markdown report.
 
+When you ask an LLM to do research or even deep research, it looks only where you would have looked at but faster.
+This repo makes Claude do extensive research and come back with actual results backed by citations.
+
 A **Sonnet** lead scopes the question and writes the report. **Haiku** sub-researchers do the searching and reading, in parallel waves. You choose how deep it goes.
+
+Can be used on other harnesses and different models as well.
+
+If you want the skill to work on Codex for example,
+ask Codex to clone the repo and swap models
+Sonnet -> Terra
+Haiku -> Luna
+
+For models like DSV4.1 Flash and GLM 5.3 Flash
+ask your harness to make the lead and sub-researchers use the same model.
 
 ## How it works
 
