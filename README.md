@@ -1,4 +1,7 @@
-# deep-research
+# aStack-deep-research
+
+<img width="2688" height="1512" alt="deep-research" src="https://github.com/user-attachments/assets/8771cdd7-619b-45ad-a39b-518ddcd677d4" />
+
 
 A [Claude Code](https://claude.com/claude-code) skill for deep, multi-source web research that ends in a cited markdown report.
 
